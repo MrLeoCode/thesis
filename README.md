@@ -10,8 +10,8 @@ This repository is a public, curated snapshot of the thesis and its canonical ev
   - Outputs and CSVs: `thesis/references/eval/lb2/20250917_141834/`
   - Figures: `thesis/references/fig/`
 
-## PDF and Release
-The final PDF is attached to the GitHub Release for this snapshot.
+## Thesis PDF
+The final PDF is included in this repository at `thesis/Thesis.pdf`.
 
 ## Reproducibility
 See `thesis/references/env/OFFICIAL_EVAL_ENV.md` and `thesis/references/eval/lb2/20250917_141834/result.txt` for the exact harness configuration.
