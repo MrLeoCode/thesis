@@ -1,0 +1,25 @@
+{
+  "timestamp": "2025-09-17 04:22:09",
+  "host": "0156-dsm-prxmx30182",
+  "cuda": "12.8",
+  "torch": "2.8.0+cu128",
+  "transformers": "4.56.1",
+  "unsloth": "2025.9.6",
+  "flash_attn_available": true,
+  "model_id": "google/gemma-3-4b-it",
+  "attn_impl": "flash_attention_2",
+  "bf16": true,
+  "load_4bit": true,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "max_seq_length": 131072,
+  "stage": "all_needles_128k",
+  "samples": 1464,
+  "per_bin_counts": {
+    "1": 303,
+    "2": 297,
+    "3": 300,
+    "4": 296,
+    "5": 268
+  }
+}

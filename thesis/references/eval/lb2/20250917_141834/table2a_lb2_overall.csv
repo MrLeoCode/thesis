@@ -1,0 +1,4 @@
+Model,n,Accuracy (%),95% CI low,95% CI high
+Baseline,503,28.43,24.45,32.6
+MRCR SFT (format-agnostic),503,21.27,17.69,24.85
+MRCR SFT (format-aware),503,22.66,19.09,26.44

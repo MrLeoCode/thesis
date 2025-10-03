@@ -1,0 +1,3 @@
+model,correct→correct,correct→incorrect,correct→invalid,incorrect→correct,incorrect→incorrect,incorrect→invalid,invalid→correct,invalid→incorrect,invalid→invalid,n
+MRCR SFT (format-agnostic),46,79,18,61,255,41,0,3,0,503
+MRCR SFT (format-aware),50,89,4,64,286,7,0,3,0,503

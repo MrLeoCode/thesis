@@ -1,0 +1,4 @@
+Length,n,Baseline Acc (%),Baseline 95% CI low,Baseline 95% CI high,MRCR SFT (format-agnostic) Acc (%),MRCR SFT (format-agnostic) 95% CI low,MRCR SFT (format-agnostic) 95% CI high,MRCR SFT (format-aware) Acc (%),MRCR SFT (format-aware) 95% CI low,MRCR SFT (format-aware) 95% CI high
+Short,180,30.56,23.89,37.22,18.89,13.33,25.0,22.22,16.11,28.33
+Medium,215,27.91,22.31,33.95,22.79,17.21,28.84,23.72,18.14,29.3
+Long,108,25.93,18.52,34.26,22.22,14.81,30.56,21.3,13.89,29.63

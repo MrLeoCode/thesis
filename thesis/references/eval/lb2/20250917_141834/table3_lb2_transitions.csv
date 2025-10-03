@@ -1,0 +1,19 @@
+model,transition,count,percent_of_total
+MRCR SFT (format-agnostic),correct→correct,46,9.15
+MRCR SFT (format-agnostic),correct→incorrect,79,15.71
+MRCR SFT (format-agnostic),correct→invalid,18,3.58
+MRCR SFT (format-agnostic),incorrect→correct,61,12.13
+MRCR SFT (format-agnostic),incorrect→incorrect,255,50.70
+MRCR SFT (format-agnostic),incorrect→invalid,41,8.15
+MRCR SFT (format-agnostic),invalid→correct,0,0.00
+MRCR SFT (format-agnostic),invalid→incorrect,3,0.60
+MRCR SFT (format-agnostic),invalid→invalid,0,0.00
+MRCR SFT (format-aware),correct→correct,50,9.94
+MRCR SFT (format-aware),correct→incorrect,89,17.69
+MRCR SFT (format-aware),correct→invalid,4,0.80
+MRCR SFT (format-aware),incorrect→correct,64,12.72
+MRCR SFT (format-aware),incorrect→incorrect,286,56.86
+MRCR SFT (format-aware),incorrect→invalid,7,1.39
+MRCR SFT (format-aware),invalid→correct,0,0.00
+MRCR SFT (format-aware),invalid→incorrect,3,0.60
+MRCR SFT (format-aware),invalid→invalid,0,0.00

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this thesis or its artifacts, please cite it as below."
+title: "Retrieval vs. Comprehension in Long-Context LLMs: A Transfer Study Using MRCR and LongBench v2"
+authors:
+  - family-names: Azzi
+    given-names: Leonardo
+year: 2025
+version: "v1.0.0"
+license: MIT
+repository-code: "https://github.com/"
+type: thesis
+thesis-type: Bachelor's
+institution: "LUISS Guido Carli University"
+date-released: "2025-09-28"

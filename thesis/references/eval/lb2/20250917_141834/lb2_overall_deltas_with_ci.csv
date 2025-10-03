@@ -1,0 +1,4 @@
+Model,Delta vs Baseline (pp),95% CI low,95% CI high
+Baseline,—,—,—
+MRCR SFT (format-agnostic),-7.16,-11.93,-2.39
+MRCR SFT (format-aware),-5.77,-10.54,-0.99

@@ -1,0 +1,16 @@
+ts_utc: 2025-09-17T14:18:34Z
+harness_commit: 2e00731f8d0bff23dc4325161044d0ed8af94c1e
+script: longbench/pred.py
+result_aggregator: longbench/result.py
+prompt: longbench/prompts/0shot.txt
+base_url: http://127.0.0.1:8000/v1
+trim_cap_tokens: 128000
+max_tokens_per_request: 128
+n_boot: 10000
+seed: 3407
+
+Model	Overall	Easy	Hard	Short	Medium	Long
+gemma3-4b-it-baseline copy	28.4	29.7	27.7	30.6	27.9	25.9
+gemma3-4b-it-baseline_backup	28.4	29.7	27.7	30.6	27.9	25.9
+gemma3-mrcr-4b-it	21.3	22.9	20.3	18.9	22.8	22.2
+gemma3-mrcr-4b-it-v2	22.7	22.9	22.5	22.2	23.7	21.3

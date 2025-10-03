@@ -1,0 +1,6 @@
+{
+  "train_runtime_s": 17884.797651529312,
+  "train_loss": 1.710175411948741,
+  "peak_reserved_GB": 75.562,
+  "avg_seq_for_tokens_sec": 37800
+}

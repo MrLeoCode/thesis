@@ -1,0 +1,14 @@
+# editors / system
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# python / notebooks (if any)
+__pycache__/
+.ipynb_checkpoints/
+
+# artifacts (keep curated bundle only)
+*.log
+*.tmp
+*.cache/
